@@ -1,1 +1,1 @@
-Jul nigga
+aku keren pintar 123
