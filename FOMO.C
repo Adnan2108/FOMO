@@ -1,1 +1,1 @@
-aku cinta smarid
+aku cinta smarid, smarid cinta aku
